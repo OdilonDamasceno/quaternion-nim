@@ -1,6 +1,6 @@
 # OBJ visualizer
 
-<img src="./image.png" alt="drawing" width="400"/>
+<img src="./assets/image.png" alt="drawing" width="400"/>
 
 ## Prerequisites
 
